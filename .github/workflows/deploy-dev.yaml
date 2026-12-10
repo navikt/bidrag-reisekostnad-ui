@@ -26,7 +26,7 @@ jobs:
               uses: actions/checkout@v7
             - name: Setup node environment
               # The setup-node action creates an .npmrc file on the runner.
-              uses: actions/setup-node@v7.1.0
+              uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
               with:
                   # The node version is specified in package.json under "engines.node".
                   # The setup-node action will read the version from there.
