@@ -31,7 +31,7 @@
         "@navikt/nav-dekoratoren-moduler": "^4.6.1",
         "@tailwindcss/postcss": "^4.3.5",
         "dayjs": "^1.11.23",
-        "env-var": "^7.5.0",
+        "env-var": "^8.0.0",
         "html-react-parser": "^6.1.10",
         "i18next": "^27.2.11",
         "iovalkey": "^0.4.0",
