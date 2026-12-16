@@ -32,10 +32,10 @@
         "@tailwindcss/postcss": "^4.3.5",
         "dayjs": "^1.11.23",
         "env-var": "^8.0.0",
-        "html-react-parser": "^6.1.10",
+        "html-react-parser": "^6.1.11",
         "i18next": "^27.2.11",
         "iovalkey": "^0.4.0",
-        "jose": "^6.3.0",
+        "jose": "^6.3.1",
         "lodash.memoize": "^4.1.2",
         "msw": "^3.0.10",
         "next": "^16.5.1",
@@ -78,7 +78,7 @@
         "tailwindcss": "^4.2.1",
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.75.0",
-        "vite": "^8.4.1",
+        "vite": "^8.4.2",
         "vitest": "^5.1.2"
     },
     "msw": {
