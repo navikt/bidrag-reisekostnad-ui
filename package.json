@@ -28,7 +28,7 @@
         "@navikt/ds-css": "^8.24.0",
         "@navikt/ds-react": "^8.24.0",
         "@navikt/ds-tailwind": "^8.24.0",
-        "@navikt/nav-dekoratoren-moduler": "^4.6.1",
+        "@navikt/nav-dekoratoren-moduler": "^5.0.0",
         "@tailwindcss/postcss": "^4.3.5",
         "dayjs": "^1.11.23",
         "env-var": "^8.0.0",
